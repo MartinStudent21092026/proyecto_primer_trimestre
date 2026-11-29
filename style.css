@@ -20,7 +20,6 @@ body {
   height: 20vh;
   width: 20vh;
   cursor: pointer;
-
 }
 .title {
   height: 100%;
@@ -37,55 +36,51 @@ body {
   height: 100%;
   width: 100%;
 }
-.cta{
-    padding: 12px 14px;
-    border-radius: 15px;
-    box-shadow: none;
-    background-color: #683CB5;
-    color: white;
-    font-size: 25px;
-    cursor: pointer;
-    transition: transform 0.15s ease, background-color 0.15s ease;
-   
-
+.cta {
+  padding: 12px 14px;
+  border-radius: 15px;
+  box-shadow: none;
+  background-color: #683cb5;
+  color: white;
+  font-size: 25px;
+  cursor: pointer;
+  transition:
+    transform 0.15s ease,
+    background-color 0.15s ease;
 }
 .cta .link {
-    text-decoration: none;
-    color: white;
-    
+  text-decoration: none;
+  color: white;
 }
-.cta:hover{
-    background-color: #F3E5F5;
-    color: #cabae6 ;
-    border-color: 2px #683CB5 ;
-    transform: scale(1.4);
-    
+.cta:hover {
+  background-color: #f3e5f5;
+  color: #cabae6;
+  border-color: 2px #683cb5;
+  transform: scale(1.4);
 }
-.cta:hover a{
-  color: #683CB5 ;
+.cta:hover a {
+  color: #683cb5;
 }
-.menu{
-   display: flex;
-   justify-content: space-around;
-   background-color: #F3E5F5;
-   height: 60px;
+.menu {
+  display: flex;
+  justify-content: space-around;
+  background-color: #f3e5f5;
+  height: 60px;
 }
 
-.menu ol{
-    border-right: #f76697;
-    display: flex;
-    align-items: center;
-    transition: transform 0.15s ease, background-color 0.15s ease;
+.menu ol {
+  border-right: #f76697;
+  display: flex;
+  align-items: center;
+  transition:
+    transform 0.15s ease,
+    background-color 0.15s ease;
 }
-.menu ol a{
+.menu ol a {
   color: #f76697;
   text-decoration: none;
-
-
 }
-.menu ol a:hover{
-  color: #683CB5;
+.menu ol a:hover {
+  color: #683cb5;
   transform: scale(1.4);
-
 }
-
