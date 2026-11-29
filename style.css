@@ -17,13 +17,16 @@ body {
   background-color: #cabae6;
 }
 .logo {
-  height: 150px;
-  width: 150px;
+  height: 20vh;
+  width: 20vh;
+  cursor: pointer;
+
 }
 .title {
   height: 100%;
   display: flex;
   align-items: center;
+  cursor: pointer;
 }
 .title p {
   color: #f76697;
@@ -46,15 +49,20 @@ body {
    
 
 }
-.cta .link a{
+.cta .link {
     text-decoration: none;
+    color: white;
     
 }
 .cta:hover{
     background-color: #F3E5F5;
-    color: #683CB5 ;
+    color: #cabae6 ;
     border-color: 2px #683CB5 ;
-    font-size: 40px;
+    transform: scale(1.4);
+    
+}
+.cta:hover a{
+  color: #683CB5 ;
 }
 .menu{
    display: flex;
@@ -72,12 +80,12 @@ body {
 .menu ol a{
   color: #f76697;
   text-decoration: none;
-  position: fixed;
+
 
 }
 .menu ol a:hover{
   color: #683CB5;
-  font-size: 20px;
+  transform: scale(1.4);
 
 }
 
