@@ -1,0 +1,45 @@
+.box-title{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    font-size: 40px;
+}
+.events{
+    background-color: #cabae6;
+    color: #f76697;
+}
+.box-events{
+    width: 100%;
+    display: flex;
+  
+
+}
+.news{
+    padding: 40px;
+    width: 70%;
+    height: 800px;
+}
+.sidebar{
+    width: 30%;
+    height: 700px;
+    padding: 30px;
+    background-color: aquamarine;
+}
+.news-article{
+    display: flex;
+    padding: 20px;
+}
+.article-img{
+   width: 30%;
+   height: 100%;
+   padding: 20px;
+}
+.article-text{
+   width: 70%;
+   height: 100%;
+   padding: 20px;
+}
+.article-img img{
+   width: 100%;
+   height: 100%;
+}
