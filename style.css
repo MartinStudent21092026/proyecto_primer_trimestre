@@ -87,7 +87,7 @@ body {
 .CTA .link{
     text-decoration: none;
 }
-/* css de javi */
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -98,7 +98,7 @@ body {
   font-family: 'Nunito', sans-serif;
 }
 
-.footer-colaboradores {
+.footer-collaborators {
   background-color: #676d70; 
   color: #e6def5;            
   padding-top: 50px;
@@ -109,7 +109,7 @@ body {
 }
 
 
-.footer-titulo {
+.footer-tittle {
   font-size: 2.3rem;
   font-weight: 300;
   letter-spacing: 0.5px;
@@ -118,7 +118,7 @@ body {
 }
 
 
-.logos-contenedor {
+.logos-container {
   display: flex;
   justify-content: space-evenly;
   align-items: center;
@@ -130,7 +130,7 @@ body {
   margin-bottom: 60px;
 }
 
-.logo-circulo {
+.logo-circle {
   width: 120px;
   height: 120px;
   background-color: #ffffff;
@@ -142,15 +142,19 @@ body {
   overflow: hidden;
 }
 
-.logo-circulo img {
+.logo-circle img {
   width: 85%;
   height: 85%;
   object-fit: contain;
   display: block;
 }
 
-.logo-grande {
-  transform: scale(1.65);
+.big-logo {
+  transform: scale(1.55);
+}
+
+.zoom-logo {
+  transform: scale(1.85)
 }
 
 
@@ -170,7 +174,7 @@ body {
 }
 
 
-.redes-box {
+.media-box {
   background-color: #d6d6d6;
   padding: 16px 28px;
   display: flex;
@@ -178,14 +182,14 @@ body {
   gap: 22px;
 }
 
-.redes-box a {
+.media-box a {
   color: #111111;
   font-size: 1.7rem;
   text-decoration: none;
   transition: opacity 0.2s ease;
 }
 
-.redes-box a:hover {
+.media-box a:hover {
   opacity: 0.7;
 }
 
