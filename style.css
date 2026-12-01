@@ -88,6 +88,7 @@ body {
     text-decoration: none;
 }
 
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -128,6 +129,7 @@ body {
   max-width: 1200px;
   padding: 0 20px;
   margin-bottom: 60px;
+  bottom: 0;
 }
 
 .logo-circle {

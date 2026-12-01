@@ -7,6 +7,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="form.css">
     <title>Unidas por la Vida</title>
   </head>
 
@@ -45,10 +46,42 @@
     </header>
 
     <main>
+      <section>
+        <div class="form-container">
+        <h1>Únete</h1>
 
+        <form>
+            <div class="field">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Nombre completo" required>
+            </div>
 
+            <div class="field">
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="Con prefijo internacional (+34)" required pattern="[0-9]{9,20}">
+            </div>
 
+            <div class="field">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Correo electrónico" required>
+            </div>
 
+            <div class="field">
+                <label for="direccion">Dirección</label>
+                <input type="text" id="direccion" name="direccion" placeholder="Domicilio, municipio, ciudad" required>
+            </div>
+
+            <div class="terms-field">
+                <label for="terminos">
+                    Términos y <br> condiciones
+                </label>
+                <input type="checkbox" id="terminos" name="terminos" required>
+            </div>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+      </section>
     </main>
 <footer class="footer-collaborators">
     <h2 class="footer-tittle">Asociaciones colaboradoras</h2>
