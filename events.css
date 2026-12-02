@@ -20,7 +20,7 @@
     height: 900px;
 }
 
-.news-article{
+.news article{
     display: flex;
     padding: 20px;
 }
