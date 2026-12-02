@@ -1,4 +1,5 @@
 .footer-collaborators {
+  font-family: 'Fredoka', sans-serif;
   background-color: #676d70;
   color: #e6def5;
   padding-top: 50px;
@@ -14,6 +15,8 @@
   letter-spacing: 0.5px;
   margin-bottom: 55px;
   text-align: center;
+    font-weight: 700;
+  font-size: 3.3rem;
 }
 
 .logos-container {
