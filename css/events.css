@@ -29,9 +29,16 @@
 }
 
 .article-text {
-  width: 70%;
-  height: 100%;
-  padding: 40px;
+    background-color: #ffffff;
+    border-left: 6px solid #e91e63;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 8px 20px rgba(147, 100, 184, 0.15);
+    flex: 1;
+    min-width: 300px;
+    line-height: 1.6;
+    color: #333333;
+    font-size: 18px;
 }
 .article-img img {
   width: 250px;

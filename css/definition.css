@@ -18,29 +18,33 @@
 
 .content {
     display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     align-items: center;
-    justify-content: space-between;
-    gap: 50px;
-    padding: 0 15px;
+    gap: 40px;
+    max-width: 1100px;
+    margin: 0 auto;
 }
 
 
 
 .text {
-    width: 48%;
-    max-width: 400px;
+    background-color: #ffffff;
+    border-left: 6px solid #e91e63;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 8px 20px rgba(147, 100, 184, 0.15);
+    flex: 1;
+    min-width: 300px;
+    line-height: 1.6;
+    color: #333333;
+    font-size: 18px;
 }
 
-.text p {
-    color: #000000;
-    font-size: 16px;
-    line-height: 1.35;
-    letter-spacing: 0.3px;
-    margin-bottom: 17px;
-}
 
 .text span {
-    color: #fa4386;
+    color: #d81b60;
+    font-weight: 600;
 }
 
 
