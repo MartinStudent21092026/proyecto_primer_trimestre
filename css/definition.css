@@ -1,7 +1,7 @@
 .cancer-mama {
     min-height: 100vh;
     background-color: #f3e6f5;
-    padding: 45px 6.3%;
+    padding: 25px;
 }
 
 
@@ -56,7 +56,7 @@
 }
 
 .imagen img {
-    width: 100%;
+    width: 80%;
     max-width: 420px;
     height: auto;
 }
