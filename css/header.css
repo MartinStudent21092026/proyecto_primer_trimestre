@@ -1,0 +1,91 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family:
+    ui-rounded, "Hiragino Maru Gothic ProN", Quicksand, Comfortaa, Manjari,
+    "Arial Rounded MT", "Arial Rounded MT Bold", Calibri, source-sans-pro,
+    sans-serif;
+}
+
+.head {
+  margin: 0px;
+  height: 20vh;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #cabae6;
+}
+.logo {
+  height: 20vh;
+  width: 20vh;
+  cursor: pointer;
+}
+.title {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+.title p {
+  color: #f76697;
+  font-size: 50px;
+  font-weight: bold;
+}
+.logo img {
+  height: 100%;
+  width: 100%;
+}
+.cta {
+  padding: 12px 14px;
+  border-radius: 15px;
+  box-shadow: none;
+  background-color: #683cb5;
+  color: white;
+  font-size: 25px;
+  cursor: pointer;
+  transition:
+    transform 0.15s ease,
+    background-color 0.15s ease;
+}
+.cta .link {
+  text-decoration: none;
+  color: white;
+}
+.cta:hover {
+  background-color: #f3e5f5;
+  color: #cabae6;
+  border-color: 2px #683cb5;
+  transform: scale(1.4);
+}
+.cta:hover a {
+  color: #683cb5;
+}
+.menu {
+  display: flex;
+  justify-content: space-around;
+  background-color: #f3e5f5;
+  height: 60px;
+}
+
+.menu ol {
+  border-right: #f76697;
+  display: flex;
+  align-items: center;
+  transition:
+    transform 0.15s ease,
+    background-color 0.15s ease;
+}
+.menu ol a {
+  color: #f76697;
+  text-decoration: none;
+}
+.menu ol a:hover {
+  color: #683cb5;
+  transform: scale(1.4);
+}
+.CTA .link {
+  text-decoration: none;
+}
+
+
+
