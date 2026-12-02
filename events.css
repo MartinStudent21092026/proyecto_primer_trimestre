@@ -28,7 +28,9 @@
    width: 30%;
    height: 100%;
    padding: 20px;
+
 }
+
 .article-text{
    width: 70%;
    height: 100%;
@@ -49,6 +51,10 @@
 .sidebar-img{
     width: 100%;
     height: 25%;
+    transition: transform 3ms ease;
+}
+.sidebar-img:hover{
+    transform: scale(1.08);
 }
 
 .sidebar-img a img{
@@ -73,4 +79,75 @@
 }
 .article-text-box p span{
     color: #f76697;
+}
+
+
+.article-img img {
+  border-radius: 50%;
+  animation: heartBeat 0.9s ease-out forwards;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.article-text-box {
+  opacity: 0;
+  animation: enteraWaterfall 0.3s ease-out forwards;
+  transition: transform 0.25s ease;
+}
+
+.article-text-box:nth-child(1) { animation-delay: 0.15s; }
+.article-text-box:nth-child(2) { animation-delay: 0.30s; }
+.article-text-box:nth-child(3) { animation-delay: 0.45s; }
+.article-text-box:nth-child(4) { animation-delay: 0.60s; }
+.article-text-box:nth-child(5) { animation-delay: 0.75s; }
+
+.article-img img:hover {
+  transform: scale(1.2);
+  box-shadow: 0 0 28px rgba(255, 79, 154, 0.55);
+}
+
+
+.article-text-box:hover p{
+  transform: translateX(8px);
+}
+
+.article-text-box:hover img {
+  animation: heartBeat 0.75s ease-in-out;
+}
+
+@keyframes showPhoto {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes enteraWaterfall
+ {
+  from {
+    opacity: 0;
+    transform: translateX(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes heartBeat {
+  0%, 100% {
+    transform: scale(1);
+  }
+  30% {
+    transform: scale(1.25); 
+  }
+  55% {
+    transform: scale(0.95); 
+  }
+  80% {
+    transform: scale(1.12);
+  }
 }
