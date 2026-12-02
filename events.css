@@ -43,6 +43,8 @@
   width: 20%;
   height: 700px;
   padding: 40px;
+  animation: enteraWaterfall 0.9s ease-out ;
+
 }
 .sidebar-img {
   width: 100%;
@@ -78,8 +80,7 @@
 }
 
 .article-img a img {
-  border-radius: 50%;
-  animation: heartBeat 0.9s ease-out forwards;
+  animation: heartBeat 0.9s ease-out;
 }
 
 .article-text-box {
