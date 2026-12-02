@@ -266,10 +266,41 @@
             </div>
         </section>
 
+      <section>
+        <div class="form-container">
+        <h1>Únete</h1>
+        <form>
+            <div class="field">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Nombre completo" required>
+            </div>
 
+            <div class="field">
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="Con prefijo internacional (+34)" required pattern="[0-9]{9,20}">
+            </div>
 
+            <div class="field">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Correo electrónico" required>
+            </div>
 
+            <div class="field">
+                <label for="direccion">Dirección</label>
+                <input type="text" id="direccion" name="direccion" placeholder="Domicilio, municipio, ciudad" required>
+            </div>
 
+            <div class="terms-field">
+                <label for="terminos">
+                    Términos y <br> condiciones
+                </label>
+                <input type="checkbox" id="terminos" name="terminos" required>
+            </div>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+      </section>
     </main>
 
 </body>
