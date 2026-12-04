@@ -1,6 +1,6 @@
 .cancer-mama {
     min-height: 100vh;
-    background-color: #f3e6f5;
+    background-color: var(--secundary-color);
     padding: 45px 6.3%;
 }
 
