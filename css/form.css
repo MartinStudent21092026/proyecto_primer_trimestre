@@ -1,7 +1,5 @@
-
-body {
+.form{
     background-color: var(--secundary-color);
-    font-family: Arial, sans-serif;
 }
 
 .form-container {
