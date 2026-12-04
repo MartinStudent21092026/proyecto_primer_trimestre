@@ -1,16 +1,16 @@
 
-.movement-section {
-background-color: #c5b6e8; 
+.motion-section {
+background-color: var(--primary-color); 
 padding: 50px 20px 65px;
 text-align: center;
 max-width: 5000px;
 margin: 100 auto;
 }
-.moviment-title {
+.motion-title {
 font-family: 'Fredoka', sans-serif;
 font-weight: 700;
 font-size: 3.3rem;
-color: #f96597;
+color: var( --third-color);
 margin-bottom: 45px;
 letter-spacing: -0.5px;
 }
@@ -22,7 +22,7 @@ max-width: 1120px;
 margin: 0 auto;
 gap: 15px;
 }
-.flecha-nav {
+.arrow-nav {
 background: transparent;
 border: none;
 color: #ffffff;
@@ -31,7 +31,7 @@ cursor: pointer;
 padding: 10px;
 transition: transform 0.2s ease, opacity 0.2s ease;
 }
-.flecha-nav:hover {
+.arrow-nav:hover {
 transform: scale(1.2);
 opacity: 0.85;
 }
@@ -45,7 +45,6 @@ max-width: 960px;
 .card {
 position: relative;
 aspect-ratio: 9 / 16;
-background-color: #e2d9f3;
 overflow: hidden;
 box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 transition: transform 0.30s ease;
