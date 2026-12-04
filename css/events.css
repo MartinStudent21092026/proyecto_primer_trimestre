@@ -109,7 +109,7 @@
 }
 
 .article-img a img:hover {
-  box-shadow: 0 0 28px rgba(255, 79, 154, 0.55);
+  box-shadow: 0 0 28px var(--third-color);
 }
 
 .article-text-box:hover p {
