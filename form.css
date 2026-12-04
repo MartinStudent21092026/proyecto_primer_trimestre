@@ -1,113 +1,129 @@
-
 * {
+    box-sizing: border-box;
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
 }
 
 body {
     background-color: #f3e5f5;
     font-family: Arial, sans-serif;
+    color: #374151;
 }
+
+.section-form {
+    padding: 4rem 1.25rem;
+}
+
+
+.form-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.form-header .kicker {
+    display: inline-block;
+    background-color: #d81b60;
+    color: #ffffff;
+    font-size: 0.75rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    padding: 0.35rem 1rem;
+    border-radius: 50px;
+    margin-bottom: 0.6rem;
+}
+
+.form-header h2 {
+    color: #4a2b6e;
+    font-size: clamp(2rem, 4vw, 2.75rem);
+    font-weight: 800;
+}
+
 
 .form-container {
     width: 100%;
-    max-width: 795px;
-    min-height: 490px;
-    margin: auto;
-    padding: 35px 40px;
+    max-width: 720px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 2.5rem;
+    border-radius: 18px;
+    border-top: 6px solid #d81b60;
+    box-shadow: 0 12px 30px rgba(74, 43, 110, 0.14);
 }
 
-h1 {
-    text-align: center;
-    color: #9670d1;
-    font-size: 48px;
-    font-weight: bold;
-    margin-bottom: 30px;
-}
 
-form {
-    width: 100%;
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.35rem;
+    margin-bottom: 1.5rem;
 }
 
 .field {
-    display: grid;
-    grid-template-columns: 130px 1fr;
-    align-items: center;
-    gap: 17px;
-    margin-bottom: 25px;
+    display: flex;
+    flex-direction: column;
 }
 
-label {
-    font-size: 20px;
+.field label {
+    font-size: 0.95rem;
     font-weight: bold;
-    color: #000;
+    color: #4a2b6e;
+    margin-bottom: 0.45rem;
 }
 
-.field input:not([type="checkbox"]) {
+.field input {
     width: 100%;
-    height: 30px;
-    border: none;
-    background-color: white;
-    padding: 5px 10px;
-    outline: none;
+    padding: 0.85rem 1rem;
+    font-size: 0.95rem;
+    border: 2px solid #e5e7eb;
+    border-radius: 10px;
+    background-color: #ffffff;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
 }
+
+.field input:focus {
+    outline: none;
+    border-color: #d81b60;
+    box-shadow: 0 0 0 4px rgba(216, 27, 96, 0.14);
+}
+
 
 .terms-field {
-    display: grid;
-    grid-template-columns: 130px 1fr;
+    display: flex;
     align-items: center;
-    gap: 17px;
-    margin-bottom: 25px;
+    gap: 0.75rem;
+    margin-bottom: 1.75rem;
+}
+
+.terms-field input[type="checkbox"] {
+    accent-color: #d81b60;
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    flex-shrink: 0;
 }
 
 .terms-field label {
-    grid-column: 1;
-    white-space: nowrap;
-}
-
-.terms-field input {
-    grid-column: 2;
-    justify-self: start;
-    appearance: none;
-    width: 58px;
-    height: 43px;
-    border-radius: 25px;
-    background-color: white;
+    font-size: 0.92rem;
+    color: #374151;
     cursor: pointer;
-    position: relative;
 }
 
-.terms-field input:checked {
-    background-color: #9670d1;
-}
-
-.terms-field input:checked::after {
-    content: "";
-    position: absolute;
-    width: 25px;
-    height: 13px;
-    border-left: 1.5px solid rgb(255, 255, 255);
-    border-bottom: 1.5px solid rgb(255, 255, 255);
-    transform: rotate(-45deg);
-    top: 11px;
-    left: 17px;
-}
-
-button {
-    display: block;
-    margin: 0 auto;
-    background-color: #9670d1;
-    color: white;
+.form-container button {
+    width: 100%;
+    background-color: #d81b60;
+    color: #ffffff;
     border: none;
-    border-radius: 16px;
-    padding: 16px 29px;
-    font-size: 32px;
+    border-radius: 50px;
+    padding: 0.95rem 1.5rem;
+    font-size: 1.1rem;
+    font-weight: bold;
     cursor: pointer;
+    transition: background-color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
 }
 
-button:hover {
-    background-color: #805bbd;
+.form-container button:hover {
+    background-color: #ad1457;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(216, 27, 96, 0.35);
 }
-
-
