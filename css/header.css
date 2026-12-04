@@ -13,7 +13,7 @@ body {
   display: flex;
   justify-content: space-around;
   align-items: center;
-  background-color: #cabae6;
+  background-color: var(--primary-color);
 }
 .logo {
   height: 20vh;
@@ -27,7 +27,7 @@ body {
   cursor: pointer;
 }
 .title p {
-  color: #f76697;
+  color: #F48FB1;
   font-size: 50px;
   font-weight: bold;
   text-shadow: 2px 2px 3px black;
