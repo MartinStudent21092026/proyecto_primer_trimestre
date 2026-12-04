@@ -4,12 +4,12 @@
   justify-content: center;
   font-weight: 700;
   font-size: 3.3rem;
-  color: #f96597;
+  color: var(--third-color);
 
 }
 .events {
   background-color: #c4b5e0;
-  color: #f76697;
+  color: var(--third-color);
 }
 .box-events {
   width: 100%;
@@ -67,11 +67,11 @@
 }
 .article-text-box p:first-child {
   margin-top: 0;
-  color: #f76697;
+  color: var(--third-color);
 }
 .article-text-box p {
   margin-top: 0;
-  color: rgba(0, 0, 0, 0.422);
+  color: var(--color-black-text);
 }
 .article-text-box img {
   width: 25px;
@@ -79,7 +79,7 @@
   padding-right: 5px;
 }
 .article-text-box p span {
-  color: #f76697;
+  color: var(--third-color);
 }
 
 .article-img a img {
