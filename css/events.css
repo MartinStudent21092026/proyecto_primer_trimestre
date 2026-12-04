@@ -1,8 +1,10 @@
 .box-title {
-  width: 100%;
+  font-family: 'Fredoka', sans-serif;
   display: flex;
   justify-content: center;
-  font-size: 40px;
+  font-weight: 700;
+  font-size: 3.3rem;
+  color: #f96597;
 }
 .events {
   background-color: #c4b5e0;
@@ -44,6 +46,7 @@
   width: 250px;
   height: 250px;
   border-radius: 150px;
+  object-fit: cover;
 }
 
 .sidebar {
