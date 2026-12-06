@@ -18,12 +18,10 @@
   cursor: pointer;
 }
 .title p {
-  color: #F48FB1;
+  color: var(--third-color);
   font-size: 50px;
   font-weight: bold;
-  text-shadow: 2px 2px 3px black;
-  text-shadow: 0 0 8px blue;
-  text-shadow: 3px 3px 5px red;
+
 }
 .logo img {
   height: 100%;
@@ -57,6 +55,7 @@ color: var(--primary-color);
   display: flex;
   justify-content: space-around;
   height: 60px;
+  background-color: var(--secundary-color);
 }
 
 .menu ol {
