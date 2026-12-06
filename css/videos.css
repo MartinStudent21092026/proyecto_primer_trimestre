@@ -1,71 +1,71 @@
-
 .motion-section {
-background-color: var(--primary-color); 
-padding: 50px 20px 65px;
-text-align: center;
-max-width: 5000px;
-margin: 100 auto;
+  background-color: var(--primary-color);
+  padding: 50px 20px 65px;
+  text-align: center;
+  max-width: 5000px;
+  margin: 100 auto;
 }
 .motion-title {
-font-family: 'Fredoka', sans-serif;
-font-weight: 700;
-font-size: 3.3rem;
-color: var( --third-color);
-margin-bottom: 45px;
-letter-spacing: -0.5px;
+  font-family: "Fredoka", sans-serif;
+  font-weight: 700;
+  font-size: 3.3rem;
+  color: var(--third-color);
+  margin-bottom: 45px;
+  letter-spacing: -0.5px;
 }
 .carousel-wrapper {
-display: flex;
-align-items: center;
-justify-content: space-between;
-max-width: 1120px;
-margin: 0 auto;
-gap: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1120px;
+  margin: 0 auto;
+  gap: 15px;
 }
 .arrow-nav {
-background: transparent;
-border: none;
-color: #ffffff;
-font-size: 1.3rem;
-cursor: pointer;
-padding: 10px;
-transition: transform 0.2s ease, opacity 0.2s ease;
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  font-size: 1.3rem;
+  cursor: pointer;
+  padding: 10px;
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease;
 }
 .arrow-nav:hover {
-transform: scale(1.2);
-opacity: 0.85;
+  transform: scale(1.2);
+  opacity: 0.85;
 }
 .grip-card {
-display: grid;
-grid-template-columns: repeat(4, 1fr);
-gap: 28px;
-width: 100%;
-max-width: 960px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px;
+  width: 100%;
+  max-width: 960px;
 }
 .card {
-position: relative;
-aspect-ratio: 9 / 16;
-overflow: hidden;
-box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-transition: transform 0.30s ease;
+  position: relative;
+  aspect-ratio: 9 / 16;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
 }
 .card:hover {
-transform: translateY(-10px);
+  transform: translateY(-10px);
 }
 .card img {
-width: 100%;
-height: 100%;
-object-fit: cover;
-display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 .video-controls {
-position: absolute;
-top: 10px;
-left: 10px;
-right: 10px;
-display: flex;
-justify-content: space-between;
-align-items: center;
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  right: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
-

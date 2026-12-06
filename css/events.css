@@ -1,11 +1,10 @@
 .box-title {
-  font-family: 'Fredoka', sans-serif;
+  font-family: "Fredoka", sans-serif;
   display: flex;
   justify-content: center;
   font-weight: 700;
   font-size: 3.3rem;
   color: var(--third-color);
-
 }
 .events {
   background-color: var(--primary-color);
@@ -46,8 +45,7 @@
   width: 20%;
   height: 700px;
   padding: 40px;
-  animation: enteraWaterfall 0.9s ease-out ;
-
+  animation: enteraWaterfall 0.9s ease-out;
 }
 .sidebar-img {
   width: 100%;

@@ -21,7 +21,6 @@
   color: var(--third-color);
   font-size: 50px;
   font-weight: bold;
-
 }
 .logo img {
   height: 100%;
@@ -46,11 +45,11 @@
 }
 .cta:hover {
   background-color: var(--secundary-color);
-  
+
   transform: scale(1.4);
 }
 .cta:hover a {
-color: var(--button-color);
+  color: var(--button-color);
 }
 .menu {
   display: flex;
@@ -59,8 +58,12 @@ color: var(--button-color);
   background-color: var(--secundary-color);
   font-weight: bolder;
 }
-
 .menu ol {
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+}
+.menu ol li {
   border-right: var(--primary-color-text);
   display: flex;
   align-items: center;
@@ -68,6 +71,7 @@ color: var(--button-color);
     transform 0.15s ease,
     background-color 0.15s ease;
 }
+
 .menu ol a {
   color: var(--primary-color-text);
   text-decoration: none;
@@ -76,7 +80,3 @@ color: var(--button-color);
   color: var(--button-color);
   transform: scale(1.4);
 }
-
-
-
-
