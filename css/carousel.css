@@ -1,6 +1,6 @@
 section:first-child {
   height: 430px;
-  background-color: #cabae6;
+  background-color: var(--primary-color);
   display: flex;
   justify-content: center;
   align-items: center;
@@ -64,7 +64,7 @@ section:first-child {
   align-items: center;
   width: 100px;
   height: 100px;
-  color: #ffffff;
+  color: var(--secundary-color-text);
   font-size: 80px;
   border-radius: 50%;
   cursor: pointer;
@@ -76,12 +76,12 @@ section:first-child {
 }
 
 .arrow:hover {
-  background-color: #f3e5f5;
+  background-color: var(--secundary-color);
 }
 
 .arrow:active {
   transform: scale(0.9);
-  background-color: #555555;
+  background-color: var(--color-footer);
 }
 
 .prev {

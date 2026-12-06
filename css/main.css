@@ -6,3 +6,14 @@
 @import url(events.css);
 @import url(form.css);
 @import url(videos.css);
+:root {
+  --primary-color: #cabae6;
+  --secundary-color: #f3e5f5;
+  --third-color: #fa4386;
+  --primary-color-text: #f48fb1;
+  --secundary-color-text: white;
+  --third-color-text: #9874d0;
+  --color-black-text: #333333;
+  --color-footer: #37474f;
+  --button-color: #683cb5;
+}

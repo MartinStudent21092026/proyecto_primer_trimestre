@@ -1,14 +1,14 @@
 .box-title {
-  font-family: 'Fredoka', sans-serif;
+  font-family: "Fredoka", sans-serif;
   display: flex;
   justify-content: center;
   font-weight: 700;
   font-size: 3.3rem;
-  color: #f96597;
+  color: var(--third-color);
 }
 .events {
-  background-color: #c4b5e0;
-  color: #f76697;
+  background-color: var(--primary-color);
+  color: var(--third-color);
 }
 .box-events {
   width: 100%;
@@ -31,16 +31,16 @@
 }
 
 .article-text {
-    background-color: #ffffff;
-    border-left: 6px solid #e91e63;
-    border-radius: 15px;
-    padding: 15px;
-    box-shadow: 0 8px 20px rgba(147, 100, 184, 0.15);
-    flex: 1;
-    min-width: 300px;
-    line-height: 1.6;
-    color: #333333;
-    font-size: 18px;
+  background-color: #ffffff;
+  border-left: 6px solid #e91e63;
+  border-radius: 15px;
+  padding: 15px;
+  box-shadow: 0 8px 20px rgba(147, 100, 184, 0.15);
+  flex: 1;
+  min-width: 300px;
+  line-height: 1.6;
+  color: #333333;
+  font-size: 18px;
 }
 .article-img img {
   width: 250px;
@@ -53,8 +53,7 @@
   width: 20%;
   height: 700px;
   padding: 40px;
-  animation: enteraWaterfall 0.9s ease-out ;
-
+  animation: enteraWaterfall 0.9s ease-out;
 }
 .sidebar-img {
   width: 100%;
@@ -74,11 +73,11 @@
 }
 .article-text-box p:first-child {
   margin-top: 0;
-  color: #f76697;
+  color: var(--third-color);
 }
 .article-text-box p {
   margin-top: 0;
-  color: rgba(0, 0, 0, 0.422);
+  color: var(--color-black-text);
 }
 .article-text-box img {
   width: 25px;
@@ -86,7 +85,7 @@
   padding-right: 5px;
 }
 .article-text-box p span {
-  color: #f76697;
+  color: var(--third-color);
 }
 
 .article-img a img {
@@ -116,7 +115,7 @@
 }
 
 .article-img a img:hover {
-  box-shadow: 0 0 28px rgba(255, 79, 154, 0.55);
+  box-shadow: 0 0 28px var(--third-color);
 }
 
 .article-text-box:hover p {

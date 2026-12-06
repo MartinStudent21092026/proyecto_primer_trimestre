@@ -1,63 +1,53 @@
 .cancer-mama {
-    min-height: 100vh;
-    background-color: #f3e6f5;
-    padding: 25px;
+  min-height: 100vh;
+  background-color: var(--secundary-color);
+  padding: 25px;
 }
-
-
 
 .cancer-title {
-    color: #9874d0;
-    width: 100%;
-    display: flex;
-    justify-content: center;
-    font-size: 20px;
-    font-weight: 800;
-
+  color: var(--third-color-text);
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: 800;
 }
-
 
 .content {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    gap: 40px;
-    margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  margin: 0 auto;
 }
-
-
 
 .text {
-    background-color: #ffffff;
-    border-left: 6px solid #e91e63;
-    border-radius: 15px;
-    padding: 30px;
-    box-shadow: 0 8px 20px rgba(147, 100, 184, 0.15);
-    flex: 1;
-    min-width: 300px;
-    line-height: 1.6;
-    color: #333333;
-    font-size: 18px;
+  background-color: #ffffff;
+  border-left: 6px solid var(--third-color);
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 8px 20px rgba(147, 100, 184, 0.15);
+  flex: 1;
+  min-width: 300px;
+  line-height: 1.6;
+  color: #333333;
+  font-size: 18px;
 }
-
 
 .text span {
-    color: #d81b60;
-    font-weight: 600;
+  color: var(--third-color);
+  font-weight: 600;
 }
 
-
-
-.imagen {
-    width: 40%;
-    display: flex;
-    justify-content: center;
+.image {
+  width: 40%;
+  display: flex;
+  justify-content: center;
 }
 
-.imagen img {
-    width: 80%;
-    max-width: 420px;
-    height: auto;
+.image img {
+  width: 80%;
+  max-width: 420px;
+  height: auto;
 }
-
