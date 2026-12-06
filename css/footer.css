@@ -41,7 +41,12 @@
   align-items: center;
   padding: 15px;
   overflow: hidden;
+  transition: 3ms ease-in-out;
 }
+.logo-circle:hover{
+  transform: scale(1.2);
+}
+
 
 .logo-circle img {
   width: 85%;
