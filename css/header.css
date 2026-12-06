@@ -42,20 +42,22 @@
 .cta .link {
   text-decoration: none;
   color: white;
+  font-weight: bold;
 }
 .cta:hover {
-  background-color: var(--secundary-color-text);
+  background-color: var(--secundary-color);
   
   transform: scale(1.4);
 }
 .cta:hover a {
-color: var(--primary-color);
+color: var(--button-color);
 }
 .menu {
   display: flex;
   justify-content: space-around;
   height: 60px;
   background-color: var(--secundary-color);
+  font-weight: bolder;
 }
 
 .menu ol {
@@ -74,9 +76,7 @@ color: var(--primary-color);
   color: var(--button-color);
   transform: scale(1.4);
 }
-.CTA .link {
-  text-decoration: none;
-}
+
 
 
 
