@@ -9,3 +9,13 @@ body {
 html {
   scroll-behavior: smooth;
 }
+
+.kicker{
+  font-size: 2.25rem;
+  font-weight: 300;
+  letter-spacing: 0.5px;
+  margin-bottom: 55px;
+  text-align: center;
+  font-weight: 700;
+
+}
