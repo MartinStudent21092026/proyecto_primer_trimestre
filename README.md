@@ -60,6 +60,8 @@ The project includes planned next steps for the landing page, such as:
 
 * **Securing new collaborations** with other partner entities.
 
+*  **Creation of social media profiles**: X, Facebook, Instagram, Tik-Tok, YouTube, etc.
+
 ---  
 
 ## 🚀 How to Run the Project Locally
