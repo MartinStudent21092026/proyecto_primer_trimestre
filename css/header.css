@@ -1,14 +1,14 @@
 .head {
   margin: 0px;
-  height: 40vh;
+  height: 20vh;
   display: flex;
   justify-content: space-around;
   align-items: center;
   background-color: var(--primary-color);
 }
 .logo {
-  height: 35vh;
-  width: 35vh;
+  height: 20vh;
+  width: 20vh;
   cursor: pointer;
 }
 .title {
