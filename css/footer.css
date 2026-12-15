@@ -9,8 +9,8 @@
   position: relative;
 }
 
-.footer-collaborators h2{
-    font-size: 2.25rem;
+.footer-collaborators h2 {
+  font-size: 2.25rem;
   font-weight: 300;
   letter-spacing: 0.5px;
   margin-bottom: 55px;
@@ -19,8 +19,8 @@
   cursor: pointer;
   transition: 1s all;
 }
-.footer-collaborators h2:hover{
-  color: var(--third-color)!important;
+.footer-collaborators h2:hover {
+  color: var(--third-color) !important;
 }
 .logos-container {
   display: flex;
@@ -46,10 +46,9 @@
   overflow: hidden;
   transition: 3ms ease-in-out;
 }
-.logo-circle:hover{
+.logo-circle:hover {
   transform: scale(1.2);
 }
-
 
 .logo-circle img {
   width: 85%;

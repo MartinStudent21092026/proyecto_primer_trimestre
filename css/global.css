@@ -10,7 +10,7 @@ html {
   scroll-behavior: smooth;
 }
 
-.kicker{
+.kicker {
   font-size: 2.25rem;
   font-weight: 300;
   letter-spacing: 0.5px;
@@ -19,11 +19,8 @@ html {
   font-weight: 700;
   cursor: pointer;
   transition: 1s all;
-
 }
-.kicker:hover{
+.kicker:hover {
   background-color: white !important;
-  color: var(--third-color)!important;
+  color: var(--third-color) !important;
 }
-
-
