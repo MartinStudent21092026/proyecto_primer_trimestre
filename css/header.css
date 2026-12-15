@@ -17,7 +17,7 @@
   align-items: center;
   cursor: pointer;
 }
-.title p {
+.title h1 {
   color: var(--third-color);
   font-size: 60px;
   font-weight: bold;

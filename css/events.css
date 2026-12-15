@@ -2,6 +2,7 @@
   background-color: var(--primary-color);
   color: var(--third-color);
   padding-top: 2.25rem;
+  padding-bottom: 2.25rem;
 }
 
 .box-title {
@@ -69,6 +70,10 @@
   object-fit: cover;
 }
 
+.second-picture{
+  margin-left: 60px
+}
+
 .sidebar {
   width: 20%;
   height: 700px;
@@ -91,7 +96,7 @@
 .article-text-box {
   display: flex;
 }
-.article-text-box p:first-child {
+.article-text-box h3:first-child {
   margin-top: 0;
   color: var(--third-color);
 }
