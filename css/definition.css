@@ -53,12 +53,11 @@
   font-weight: 600;
 }
 
-.glossary{
+.glossary {
   color: var(--third-color);
   font-weight: 600;
   cursor: pointer;
   text-decoration: none;
-
 }
 .image {
   width: 40%;
