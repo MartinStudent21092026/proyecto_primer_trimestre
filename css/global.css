@@ -1,0 +1,26 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family:
+    ui-rounded, "Hiragino Maru Gothic ProN", Quicksand, Comfortaa, Manjari,
+    "Arial Rounded MT", "Arial Rounded MT Bold", Calibri, source-sans-pro,
+    sans-serif;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+.kicker {
+  font-size: 2.25rem;
+  font-weight: 300;
+  letter-spacing: 0.5px;
+  margin-bottom: 55px;
+  text-align: center;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 1s all;
+}
+.kicker:hover {
+  background-color: white !important;
+  color: var(--third-color) !important;
+}

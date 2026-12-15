@@ -1,0 +1,87 @@
+.motion-section {
+  background-color: var(--primary-color);
+  padding: 50px 20px 65px;
+  text-align: center;
+  max-width: 5000px;
+  margin: 0 auto;
+}
+
+.motion-title-box {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 45px;
+}
+
+.motion-title-box .kicker {
+  display: inline-block;
+  background-color: var(--third-color);
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: clamp(1.1rem, 2.2vw, 1.5rem);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  padding: 0.65rem 1.85rem;
+  border-radius: 50px;
+  margin: 0;
+}
+.carousel-videos-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1120px;
+  margin: 0 auto;
+  gap: 15px;
+}
+.arrow-nav {
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  font-size: 1.3rem;
+  cursor: pointer;
+  padding: 10px;
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease;
+}
+.arrow-nav:hover {
+  transform: scale(1.2);
+  opacity: 0.85;
+}
+.grip-card {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px;
+  width: 100%;
+  max-width: 960px;
+}
+.card {
+  border-radius: 30px;
+  position: relative;
+  aspect-ratio: 9 / 16;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-10px);
+}
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 30px;
+}
+
+.video-controls {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  right: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}

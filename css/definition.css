@@ -1,0 +1,72 @@
+.cancer-mama {
+  min-height: 100vh;
+  background-color: var(--secundary-color);
+  padding: 25px;
+}
+
+.cancer-title {
+  flex: 0 0 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 63px;
+}
+
+.cancer-title .kicker {
+  display: inline-block;
+  background-color: var(--third-color);
+  color: #ffffff;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  padding: 0.65rem 1.75rem;
+  border-radius: 50px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  margin: 0 auto;
+}
+
+.text {
+  background-color: #ffffff;
+  border-left: 6px solid var(--third-color);
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 8px 20px rgba(147, 100, 184, 0.15);
+  flex: 1;
+  min-width: 300px;
+  line-height: 1.6;
+  color: #333333;
+  font-size: 18px;
+}
+
+.text span {
+  color: var(--third-color);
+  font-weight: 600;
+}
+
+.glossary {
+  color: var(--third-color);
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+}
+.image {
+  width: 40%;
+  display: flex;
+  justify-content: center;
+}
+
+.image img {
+  width: 80%;
+  max-width: 420px;
+  height: auto;
+}
