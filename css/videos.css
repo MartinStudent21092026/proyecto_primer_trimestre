@@ -3,15 +3,29 @@
   padding: 50px 20px 65px;
   text-align: center;
   max-width: 5000px;
-  margin: 100 auto;
+  margin: 0 auto;
 }
-.motion-title {
-  font-family: "Fredoka", sans-serif;
-  font-weight: 700;
-  font-size: 3.3rem;
-  color: var(--third-color);
+
+.motion-title-box {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
   margin-bottom: 45px;
-  letter-spacing: -0.5px;
+}
+
+.motion-title.kicker {
+  display: inline-block;
+  background-color: var(--third-color);
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: clamp(1.1rem, 2.2vw, 1.5rem);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  padding: 0.65rem 1.85rem;
+  border-radius: 50px;
+  margin: 0;
 }
 .carousel-wrapper {
   display: flex;
