@@ -37,6 +37,18 @@ The project is organized into different blocks designed to inform visitors and e
 
 ---
 
+## 🔜 Next Steps
+
+The project includes planned next steps for the landing page, such as:
+
+* **Accessibility improvements**: adapting the landing page for other formats, such as mobile or tablet, and tailoring content for individuals with visual impairments.
+
+* **Periodically updating** the list of events available for participation.
+
+* **Securing new collaborations** with other partner entities.
+
+---  
+
 ## 🚀 How to Run the Project Locally
 
 1. Clone this repository to your local machine:
