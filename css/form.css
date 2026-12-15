@@ -112,9 +112,9 @@
   font-weight: bold;
   cursor: pointer;
   transition:
-    background-color 0.25s ease,
-    transform 0.2s ease,
-    box-shadow 0.25s ease;
+  background-color 0.25s ease,
+  transform 0.2s ease,
+  box-shadow 0.25s ease;
 }
 
 .form-container button:hover {
