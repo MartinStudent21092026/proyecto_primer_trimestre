@@ -17,5 +17,13 @@ html {
   margin-bottom: 55px;
   text-align: center;
   font-weight: 700;
+  cursor: pointer;
+  transition: 1s all;
 
 }
+.kicker:hover{
+  background-color: white !important;
+  color: var(--third-color)!important;
+}
+
+
